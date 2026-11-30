@@ -3,8 +3,8 @@ title: Quick Start Guide Conversion Rules
 aliases: [QSG conversion, rebuild old guides on template]
 tags: [template, process, documentation]
 created: 2026-10-06
-updated: 2026-11-17
-sources: [sources/2026-10-06-amb-clinician-rooming-a-patient-nurse-v3-old.pdf, sources/2026-11-09-amb-bcma-faq-v8-old.docx, sources/2026-11-17-procedure-documentation-tipsheet-old.docx, sources/2026-11-17-amb-mychart-practice-environment-tipsheet-old.pdf, sources/2026-10-06-epic-training-quick-start-guide-template.md]
+updated: 2026-11-30
+sources: [sources/2026-10-06-amb-clinician-rooming-a-patient-nurse-v3-old.pdf, sources/2026-11-09-amb-bcma-faq-v8-old.docx, sources/2026-11-17-procedure-documentation-tipsheet-old.docx, sources/2026-11-17-amb-mychart-practice-environment-tipsheet-old.pdf, sources/2026-11-30-amb-ancillary-how-to-create-a-note-speech-therapy-v2-old.docx, sources/2026-10-06-epic-training-quick-start-guide-template.md]
 ---
 
 # Quick Start Guide Conversion Rules
@@ -53,8 +53,16 @@ Rules the user set for rebuilding old PDF guides on the [[Epic Training Quick St
 - Headings can hold the purple blank. It also appears in the TOC entry.
 - "Epic" inside a URL (host name or path) is left alone: changing it breaks the live link. The link stays, and the user is told. Practice-environment logins in tables are copied exactly.
 
+## Concept lists and mixed cells (first seen 2026-11-30, Speech Therapy note guide)
+- A list of definitions (SmartLinks, SmartTexts, and so on) is a bullet list, not numbered steps. Terms stay bold.
+- Source "informational" boxes with an "i" icon become Efficiency Tips even when they only explain the screen, as in the Procedure Documentation guide.
+- A table cell can hold a sentence plus bullets. A table with an empty top-left cell keeps the empty cell.
+- Literal asterisks (a "***" wildcard marker) are written `\\*\\*\\*` in a config so they are not read as bold.
+- Obvious typos are fixed (effiency, "on th right-hand", "usedin") and a missing final period is added. Inconsistent product-term capitalization (Smartlist, Smartlink) is made to match the rest of the source.
+- Source terms that look odd but are real product names are left alone ("butler" icon).
+
 ## How a guide is built
-- tools/run_guide.sh <config.py> <out.docx> builds from the template stored in sources/, renders with LibreOffice, fills TOC page numbers until stable, and validates. A guide's text lives in a config file: tools/guides/rooming.py, tools/guides/bcma_faq.py, tools/guides/procedure_documentation.py, tools/guides/mychart_pra.py. tools/build_guide.py documents the content kinds and inline markup (bold, italic, yellow hand-added markers, purple blank, links, extra bullet levels, data tables, line breaks).
+- tools/run_guide.sh <config.py> <out.docx> builds from the template stored in sources/, renders with LibreOffice, fills TOC page numbers until stable, and validates. A guide's text lives in a config file: tools/guides/rooming.py, tools/guides/bcma_faq.py, tools/guides/procedure_documentation.py, tools/guides/mychart_pra.py, tools/guides/speech_therapy_note.py. tools/build_guide.py documents the content kinds and inline markup (bold, italic, yellow hand-added markers, purple blank, links, extra bullet levels, data tables, line breaks).
 - It clones the template's own callout tables and icons, restarts numbering per list, sets the header, shades the header brand word as the purple blank, and removes the template name and old links from the file internals. Word's F9 refreshes the TOC.
 - Regression check: rebuilding the Rooming guide from its config gives text identical to the delivered file.
 

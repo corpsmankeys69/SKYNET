@@ -10,9 +10,9 @@ Content kinds:
   step / bullet   numbered step (restarts per list) / level-2 bullet under a step
   bullet0         standalone bullet list item (not under a step)
   shot / shot0    highlighted [Screenshot: ...] placeholder, indented under a step / flush left
-  table           data table: text = {'widths': [twips...], 'title': str|None, 'header': [...], 'rows': [[...]]}; black 0.5 pt borders, bold header, no shading
+  table           data table (cells: str, or a list of str / ('bullet', str); 'bold_first_col': True): text = {'widths': [twips...], 'title': str|None, 'header': [...], 'rows': [[...]]}; black 0.5 pt borders, bold header, no shading
   tip / note      Efficiency Tip box / Important Note box (cloned from the template, icons kept)
-Inline markup: **bold**, __italic__, [[hand-added marker]] (yellow), ((blank)) (purple blank placeholder),
+Inline markup: **bold**, __italic__, \\* (literal asterisk), [[hand-added marker]] (yellow), ((blank)) (purple blank placeholder),
                {{link:rId|text}} (hyperlink using LINKS[rId]).
 Page numbers for the TOC come from pages.json (see run_guide.sh).
 """
@@ -35,11 +35,12 @@ def esc(t):
 def runs(text, base_rpr='', italic=False):
     """Parse **bold**, [[marker]], ((blank)) and {{link:rId|text}} markup into runs."""
     out = []
+    text = text.replace('\\*', '\x01')     # \* is a literal asterisk, not bold markup
     for part in re.split(r'(\[\[.*?\]\]|\(\(blank\)\)|\{\{link:.*?\}\})', text):
         if not part:
             continue
         if part.startswith('[['):
-            label = '[' + part[2:-2] + ']'
+            label = '[' + part[2:-2].replace('\x01', '*') + ']'
             out.append('<w:r><w:rPr>%s<w:highlight w:val="yellow"/></w:rPr><w:t xml:space="preserve">%s</w:t></w:r>' % (base_rpr, esc(label)))
             continue
         if part == '((blank))':
@@ -57,7 +58,7 @@ def runs(text, base_rpr='', italic=False):
                 if not sub:
                     continue
                 it = '<w:i/><w:iCs/>' if j % 2 else ''
-                out.append('<w:r><w:rPr>%s%s%s</w:rPr><w:t xml:space="preserve">%s</w:t></w:r>' % (base_rpr, b, it, esc(sub).replace('\n', '</w:t><w:br/><w:t xml:space="preserve">')))
+                out.append('<w:r><w:rPr>%s%s%s</w:rPr><w:t xml:space="preserve">%s</w:t></w:r>' % (base_rpr, b, it, esc(sub).replace('\x01', '*').replace('\n', '</w:t><w:br/><w:t xml:space="preserve">')))
     return ''.join(out)
 
 _bm = [100]
@@ -92,6 +93,16 @@ def list_item(text, numid, ilvl, keep=False):
 def shot(text, indent=720):
     return '<w:p><w:pPr>%s</w:pPr>%s</w:p>' % ('<w:ind w:left="%d"/>' % indent if indent else '', runs(text))
 
+nums = []          # new w:num definitions
+numid = 4
+current = None
+
+def make_num():
+    global numid
+    numid += 1
+    nums.append('<w:num w:numId="%d"><w:abstractNumId w:val="1"/></w:num>' % numid)
+    return numid
+
 def bullet0(text, numid, keep=False, left=720):
     return ('<w:p><w:pPr><w:pStyle w:val="ListParagraph"/>%s<w:numPr><w:ilvl w:val="1"/><w:numId w:val="%d"/></w:numPr>'
             '<w:ind w:left="%d" w:hanging="360"/></w:pPr>%s</w:p>' % ('<w:keepNext/>' if keep else '', numid, left, runs(text)))
@@ -107,7 +118,17 @@ def data_table(spec):
     def cell(text, w, bold=False, span=1):
         tcpr = '<w:tcW w:w="%d" w:type="dxa"/>%s' % (w, '<w:gridSpan w:val="%d"/>' % span if span > 1 else '')
         rpr = '<w:b/><w:bCs/>' if bold else ''
-        return '<w:tc><w:tcPr>%s</w:tcPr><w:p><w:pPr><w:keepNext/><w:spacing w:before="40" w:after="40"/></w:pPr>%s</w:p></w:tc>' % (tcpr, runs(text, base_rpr=rpr))
+        items = text if isinstance(text, list) else [text]
+        paras, bl = [], None
+        for it in items:
+            if isinstance(it, tuple):
+                if bl is None:
+                    bl = make_num()
+                paras.append('<w:p><w:pPr><w:keepNext/><w:numPr><w:ilvl w:val="1"/><w:numId w:val="%d"/></w:numPr><w:spacing w:before="20" w:after="20"/>'
+                             '<w:ind w:left="720" w:hanging="360"/></w:pPr>%s</w:p>' % (bl, runs(it[1], base_rpr=rpr)))
+            else:
+                paras.append('<w:p><w:pPr><w:keepNext/><w:spacing w:before="40" w:after="40"/></w:pPr>%s</w:p>' % runs(it, base_rpr=rpr))
+        return '<w:tc><w:tcPr>%s</w:tcPr>%s</w:tc>' % (tcpr, ''.join(paras))
     def row(cells, header=False):
         trpr = '<w:trPr><w:cantSplit/>%s</w:trPr>' % ('<w:tblHeader/>' if header else '')
         return '<w:tr>%s%s</w:tr>' % (trpr, ''.join(cells))
@@ -116,7 +137,7 @@ def data_table(spec):
         rows.append(row([cell(spec['title'], total, True, len(widths))]))
     rows.append(row([cell(t, w, True) for t, w in zip(spec['header'], widths)], header=True))
     for r in spec['rows']:
-        rows.append(row([cell(t, w) for t, w in zip(r, widths)]))
+        rows.append(row([cell(t, w, bool(spec.get('bold_first_col')) and i == 0) for i, (t, w) in enumerate(zip(r, widths))]))
     # keepNext on every row but the last keeps the table on one page
     xml = ('<w:tbl><w:tblPr><w:tblW w:w="%d" w:type="dxa"/><w:tblInd w:w="115" w:type="dxa"/><w:tblBorders>%s</w:tblBorders>'
            '<w:tblLayout w:type="fixed"/><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr>'
@@ -158,9 +179,6 @@ def box(kind, text):
 
 # ---------------------------------------------------------------- body
 body = []
-nums = []          # new w:num definitions
-numid = 4
-current = None
 
 def new_list():
     global numid, current

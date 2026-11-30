@@ -49,3 +49,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_MyChart_PRA_Environment_Tip_Sheet.docx, tools/guides/mychart_pra.py
 - Updated: [[Quick Start Guide Conversion Rules]] (tables, URLs, callout meaning rule), tools/build_guide.py (data tables, blanks inside headings and TOC, line breaks)
 - Notes: Seven "Epic" mentions in text plus the header brand word are purple blanks. Two URLs that contain "epic" (host name and path) were kept so the links keep working. Data tables follow the callout style with no shading, which departs from the source's purple header; flagged to the user.
+
+## 2026-11-30 — Converted the Speech Therapy "How to Write a Note" guide onto the template
+- Source: sources/2026-11-30-amb-ancillary-how-to-create-a-note-speech-therapy-v2-old.docx (v.2 03.12.21 UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_How_to_Write_a_Note_Speech_Therapy.docx, tools/guides/speech_therapy_note.py
+- Updated: [[Quick Start Guide Conversion Rules]] (concept lists, mixed table cells, literal asterisks), tools/build_guide.py (multi-paragraph table cells with bullets, \\* escape)
+- Notes: Header brand word and five "Epic" mentions are purple blanks; none left in the file. Source had two Heading 1s and two Heading 2s; mapped to Heading 2 and Heading 3 under a Heading 1 from the header title. The trailing SmartText/SmartPhrase table was kept in place at the end of "Editing Your Note".

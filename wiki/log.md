@@ -90,3 +90,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Source: sources/2026-12-06-amb-mychart-practice-environment-tipsheet-docx-11302026.docx (footer 11.30.2026 JMAMB/KK, UW Medicine | FHCC)
 - Updated: deliverables/Epic_Training_Quick_Start_Guide_MyChart_PRA_Environment_Tip_Sheet.docx (replaced), [[Quick Start Guide Conversion Rules]]
 - Notes: Every sentence in the new source matches tools/guides/mychart_pra.py, so no config change. The rebuilt text equals the version delivered on 2026-11-17; only the layout settings from later builder changes differ. The two web addresses containing "epic" remain, as before.
+
+## 2026-12-07 — Converted the Change Provider on a Multi-Provider Schedule guide onto the template
+- Source: sources/2026-12-07-amb-clinician-change-provider-multi-provider-schedule-v1-old.docx (v.1 01.27.2021, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Change_Provider_on_a_Multi_Provider_Schedule.docx, tools/guides/change_provider_schedule.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: "Epic" appeared in the header (source body also repeated the brand line as a heading) and once in the intro sentence; all are purple blanks and none is left in the file. No builder changes.

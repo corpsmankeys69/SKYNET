@@ -61,3 +61,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_AMB_BCMA_Tip_Sheet.docx, tools/guides/bcma_tipsheet.py
 - Updated: [[Quick Start Guide Conversion Rules]] (repeat-pattern note)
 - Notes: Header brand word and one step mention of "Epic" are purple blanks; none left in the file. Two "i" boxes became Efficiency Tips and the "!" box an Important Note. No builder changes were needed.
+
+## 2026-12-02 — Converted the AMB BCMA SlicerDicer Reports tip sheet onto the template
+- Source: sources/2026-12-02-amb-bcma-slicerdicer-reports-tip-sheet-v1-old.docx (v.1 2025.05.22 EYL, UW Medicine)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_AMB_BCMA_SlicerDicer_Reports_Tip_Sheet.docx, tools/guides/bcma_slicerdicer.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Header brand word and one step mention of "Epic" are purple blanks; none left in the file. The closing "learn more" box kept both live links. No builder changes needed.

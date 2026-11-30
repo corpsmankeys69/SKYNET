@@ -3,8 +3,8 @@ title: Quick Start Guide Conversion Rules
 aliases: [QSG conversion, rebuild old guides on template]
 tags: [template, process, documentation]
 created: 2026-10-06
-updated: 2026-12-05
-sources: [sources/2026-10-06-amb-clinician-rooming-a-patient-nurse-v3-old.pdf, sources/2026-11-09-amb-bcma-faq-v8-old.docx, sources/2026-11-17-procedure-documentation-tipsheet-old.docx, sources/2026-11-17-amb-mychart-practice-environment-tipsheet-old.pdf, sources/2026-11-30-amb-ancillary-how-to-create-a-note-speech-therapy-v2-old.docx, sources/2026-12-01-amb-bcma-tip-sheet-v3-old.docx, sources/2026-12-02-amb-bcma-slicerdicer-reports-tip-sheet-v1-old.docx, sources/2026-12-03-amb-health-maintenance-follow-up-dates-v1-old.docx, sources/2026-12-04-amb-anti-amyloid-checklist-v1-old.docx, sources/2026-12-05-amb-clinician-mychart-questionnaires-quick-start-guide-v2-old.docx, sources/2026-10-06-epic-training-quick-start-guide-template.md]
+updated: 2026-12-06
+sources: [sources/2026-10-06-amb-clinician-rooming-a-patient-nurse-v3-old.pdf, sources/2026-11-09-amb-bcma-faq-v8-old.docx, sources/2026-11-17-procedure-documentation-tipsheet-old.docx, sources/2026-11-17-amb-mychart-practice-environment-tipsheet-old.pdf, sources/2026-11-30-amb-ancillary-how-to-create-a-note-speech-therapy-v2-old.docx, sources/2026-12-01-amb-bcma-tip-sheet-v3-old.docx, sources/2026-12-02-amb-bcma-slicerdicer-reports-tip-sheet-v1-old.docx, sources/2026-12-03-amb-health-maintenance-follow-up-dates-v1-old.docx, sources/2026-12-04-amb-anti-amyloid-checklist-v1-old.docx, sources/2026-12-05-amb-clinician-mychart-questionnaires-quick-start-guide-v2-old.docx, sources/2026-12-06-amb-mychart-practice-environment-tipsheet-docx-11302026.docx, sources/2026-10-06-epic-training-quick-start-guide-template.md]
 ---
 
 # Quick Start Guide Conversion Rules
@@ -71,6 +71,8 @@ Rules the user set for rebuilding old PDF guides on the [[Epic Training Quick St
 
 - Long guide with internal page references (MyChart Questionnaires, 2026-12-05, 26 pages to 6): "Link: Page 12" style references become live links with a PAGEREF field, as the template says page references should be, so the numbers follow the new layout. "See Appendix" becomes a link to the heading. Source headings map straight across (Heading 1 title, Heading 2 workflows, Heading 3 subtopics); an appendix of images is a main topic with one placeholder per image. Hint lines styled as Heading 4 are callouts. The source's own table of contents is dropped, because the template builds one. When the source header has only two lines, header line 3 comes from the file name and the user is told.
 - Main topics start a new page with the heading's own page-break-before setting, not a separate break paragraph, so a page that ends exactly full does not leave a blank page.
+
+- A guide that arrives a second time in another format (MyChart PRA tip sheet, PDF on 2026-11-17, then the editable .docx footed 11.30.2026 JMAMB/KK on 2026-12-06): compare the new source with the existing config first. If the text is identical, rebuild with the current builder, replace the delivered file, and tell the user the content did not change and what the new footer date is. The footer stays theirs to edit.
 
 ## How a guide is built
 - tools/run_guide.sh <config.py> <out.docx> builds from the template stored in sources/, renders with LibreOffice, fills TOC page numbers until stable, and validates. A guide's text lives in a config file: tools/guides/rooming.py, tools/guides/bcma_faq.py, tools/guides/procedure_documentation.py, tools/guides/mychart_pra.py, tools/guides/speech_therapy_note.py, tools/guides/bcma_tipsheet.py, tools/guides/bcma_slicerdicer.py, tools/guides/health_maintenance_followup.py, tools/guides/anti_amyloid_checklist.py, tools/guides/mychart_questionnaires.py. tools/build_guide.py documents the content kinds and inline markup (bold, italic, yellow hand-added markers, purple blank, links, extra bullet levels, data tables, line breaks).

@@ -85,3 +85,8 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_MyChart_Questionnaires.docx, tools/guides/mychart_questionnaires.py
 - Updated: [[Quick Start Guide Conversion Rules]], tools/build_guide.py (live "Page N" references, links to headings, main topics use page-break-before)
 - Notes: Only the template header brand word had "Epic" (the source header was the only place); it is a purple blank and none is left in the file. Header line 3 "Ambulatory | Clinician" was inferred from the file name because the source header had no audience line. All nine earlier guides rebuild to text identical to their delivered files.
+
+## 2026-12-06 — Re-received the MyChart PRA tip sheet as an editable .docx; rebuilt on the current builder
+- Source: sources/2026-12-06-amb-mychart-practice-environment-tipsheet-docx-11302026.docx (footer 11.30.2026 JMAMB/KK, UW Medicine | FHCC)
+- Updated: deliverables/Epic_Training_Quick_Start_Guide_MyChart_PRA_Environment_Tip_Sheet.docx (replaced), [[Quick Start Guide Conversion Rules]]
+- Notes: Every sentence in the new source matches tools/guides/mychart_pra.py, so no config change. The rebuilt text equals the version delivered on 2026-11-17; only the layout settings from later builder changes differ. The two web addresses containing "epic" remain, as before.

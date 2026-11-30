@@ -200,6 +200,8 @@ for idx, item in enumerate(CONTENT):
         body.append(heading(int(kind[1]), text))
         in_list = False
     elif kind == 'p':
+        if idx and CONTENT[idx - 1][0] == 'p':
+            body.append('<w:p/>')            # the template separates paragraphs with an empty paragraph
         body.append(plain(text, keep)); in_list = False
     elif kind == 'step':
         if not in_list:

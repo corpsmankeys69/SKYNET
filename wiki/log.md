@@ -67,3 +67,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_AMB_BCMA_SlicerDicer_Reports_Tip_Sheet.docx, tools/guides/bcma_slicerdicer.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Header brand word and one step mention of "Epic" are purple blanks; none left in the file. The closing "learn more" box kept both live links. No builder changes needed.
+
+## 2026-12-03 — Converted the Health Maintenance follow-up dates guide onto the template
+- Source: sources/2026-12-03-amb-health-maintenance-follow-up-dates-v1-old.docx (v.1 09.23.2021, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Health_Maintenance_Follow_up_Dates.docx, tools/guides/health_maintenance_followup.py
+- Updated: [[Quick Start Guide Conversion Rules]], tools/build_guide.py (empty paragraph between consecutive body paragraphs)
+- Notes: The source had no "Epic" text; only the template header brand word is a purple blank. All seven earlier guides were rebuilt after the builder change and their text is identical to the delivered files.

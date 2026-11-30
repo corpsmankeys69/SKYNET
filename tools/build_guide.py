@@ -13,7 +13,7 @@ Content kinds:
   shot / shot0    highlighted [Screenshot: ...] placeholder, indented under a step / flush left
   table           data table (cells: str, or a list of str / ('bullet', str); 'bold_first_col': True): text = {'widths': [twips...], 'title': str|None, 'header': [...], 'rows': [[...]]}; black 0.5 pt borders, bold header, no shading
   tip / note      Efficiency Tip box / Important Note box (cloned from the template, icons kept)
-Inline markup: **bold**, __italic__, \\* (literal asterisk), [[hand-added marker]] (yellow), ((blank)) (purple blank placeholder),
+Inline markup: {{pg:Heading text}} ("Page N" link that updates), {{go:Heading text|label}} (link to a heading), **bold**, __italic__, \\* (literal asterisk), [[hand-added marker]] (yellow), ((blank)) (purple blank placeholder),
                {{link:rId|text}} (hyperlink using LINKS[rId]).
 Page numbers for the TOC come from pages.json (see run_guide.sh).
 """
@@ -33,11 +33,22 @@ BLANK = '[' + '\u00a0' * 6 + ']'
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
+BM_BY_TEXT = {}      # heading text -> bookmark name, filled before the body is built
+
+def pageref(heading_text):
+    bm = BM_BY_TEXT[heading_text]
+    nw = '<w:rPr><w:rStyle w:val="Hyperlink"/></w:rPr>'
+    pg = str(pages.get(heading_text, 2))
+    return ('<w:hyperlink w:anchor="%s" w:history="1"><w:r>%s<w:t xml:space="preserve">Page </w:t></w:r>'
+            '<w:r>%s<w:fldChar w:fldCharType="begin"/></w:r><w:r>%s<w:instrText xml:space="preserve"> PAGEREF %s \\h </w:instrText></w:r>'
+            '<w:r>%s<w:fldChar w:fldCharType="separate"/></w:r><w:r>%s<w:t>%s</w:t></w:r><w:r>%s<w:fldChar w:fldCharType="end"/></w:r></w:hyperlink>'
+            ) % (bm, nw, nw, nw, bm, nw, nw, pg, nw)
+
 def runs(text, base_rpr='', italic=False):
     """Parse **bold**, [[marker]], ((blank)) and {{link:rId|text}} markup into runs."""
     out = []
     text = text.replace('\\*', '\x01')     # \* is a literal asterisk, not bold markup
-    for part in re.split(r'(\[\[.*?\]\]|\(\(blank\)\)|\{\{link:.*?\}\})', text):
+    for part in re.split(r'(\[\[.*?\]\]|\(\(blank\)\)|\{\{link:.*?\}\}|\{\{pg:.*?\}\}|\{\{go:.*?\}\})', text):
         if not part:
             continue
         if part.startswith('[['):
@@ -46,6 +57,13 @@ def runs(text, base_rpr='', italic=False):
             continue
         if part == '((blank))':
             out.append('<w:r><w:rPr>%s<w:shd w:val="clear" w:color="auto" w:fill="%s"/></w:rPr><w:t xml:space="preserve">%s</w:t></w:r>' % (base_rpr, PURPLE, BLANK))
+            continue
+        if part.startswith('{{pg:'):
+            out.append(pageref(part[5:-2]))
+            continue
+        if part.startswith('{{go:'):
+            target, label = part[5:-2].split('|', 1)
+            out.append('<w:hyperlink w:anchor="%s" w:history="1"><w:r><w:rPr><w:rStyle w:val="Hyperlink"/></w:rPr><w:t xml:space="preserve">%s</w:t></w:r></w:hyperlink>' % (BM_BY_TEXT[target], esc(label)))
             continue
         if part.startswith('{{link:'):
             rid, label = part[7:-2].split('|', 1)
@@ -77,12 +95,12 @@ def heading_runs(text, base_rpr=''):
             out.append('<w:r>%s<w:t xml:space="preserve">%s</w:t></w:r>' % ('<w:rPr>%s</w:rPr>' % base_rpr if base_rpr else '', esc(piece)))
     return ''.join(out)
 
-def heading(level, text):
+def heading(level, text, newpage=False):
     _bm[0] += 1
     name = '_Toc2414%05d' % _bm[0]
     toc_entries.append((level, text, name))
-    return ('<w:p><w:pPr><w:pStyle w:val="Heading%d"/></w:pPr><w:bookmarkStart w:id="%d" w:name="%s"/>'
-            '%s<w:bookmarkEnd w:id="%d"/></w:p>') % (level, _bm[0], name, heading_runs(text), _bm[0])
+    return ('<w:p><w:pPr><w:pStyle w:val="Heading%d"/>%s</w:pPr><w:bookmarkStart w:id="%d" w:name="%s"/>'
+            '%s<w:bookmarkEnd w:id="%d"/></w:p>') % (level, '<w:pageBreakBefore/>' if newpage else '', _bm[0], name, heading_runs(text), _bm[0])
 
 def plain(text, keep=False):
     return '<w:p>%s%s</w:p>' % ('<w:pPr><w:keepNext/></w:pPr>' if keep else '', runs(text))
@@ -180,6 +198,8 @@ def box(kind, text):
 
 # ---------------------------------------------------------------- body
 body = []
+for _n, _it in enumerate([c for c in CONTENT if c[0] in ('h1', 'h2', 'h3')], start=101):
+    BM_BY_TEXT[_it[1]] = '_Toc2414%05d' % _n
 
 def new_list():
     global numid, current
@@ -194,11 +214,9 @@ for idx, item in enumerate(CONTENT):
     keep = nxt in ('shot', 'shot0', 'tip', 'note', 'table')
     flags = item[2:] if len(item) > 2 else ()
     if kind in ('h1', 'h2', 'h3'):
-        if 'pagebreak' in flags:
-            body.append(PAGEBREAK)
-        elif kind == 'h3' and body and not body[-1].startswith('<w:p><w:r><w:br'):
+        if 'pagebreak' not in flags and kind == 'h3' and body and not body[-1].startswith('<w:p><w:r><w:br'):
             body.append('<w:p/>')
-        body.append(heading(int(kind[1]), text))
+        body.append(heading(int(kind[1]), text, 'pagebreak' in flags))
         in_list = False
     elif kind == 'p':
         if idx and CONTENT[idx - 1][0] == 'p':

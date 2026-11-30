@@ -79,3 +79,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Anti_Amyloid_Checklist.docx, tools/guides/anti_amyloid_checklist.py
 - Updated: [[Quick Start Guide Conversion Rules]], tools/build_guide.py (indented paragraph inside a numbered list)
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. All eight earlier guides rebuild to text identical to their delivered files. Judgment calls to confirm: regrouped headings, Phase headings as Heading 3, one heading text repeated in the source kept as is.
+
+## 2026-12-05 — Converted the MyChart (eCare) Questionnaires Quick Start Guide onto the template
+- Source: sources/2026-12-05-amb-clinician-mychart-questionnaires-quick-start-guide-v2-old.docx (v.2 03.17.2021, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_MyChart_Questionnaires.docx, tools/guides/mychart_questionnaires.py
+- Updated: [[Quick Start Guide Conversion Rules]], tools/build_guide.py (live "Page N" references, links to headings, main topics use page-break-before)
+- Notes: Only the template header brand word had "Epic" (the source header was the only place); it is a purple blank and none is left in the file. Header line 3 "Ambulatory | Clinician" was inferred from the file name because the source header had no audience line. All nine earlier guides rebuild to text identical to their delivered files.

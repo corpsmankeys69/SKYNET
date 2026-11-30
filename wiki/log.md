@@ -55,3 +55,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_How_to_Write_a_Note_Speech_Therapy.docx, tools/guides/speech_therapy_note.py
 - Updated: [[Quick Start Guide Conversion Rules]] (concept lists, mixed table cells, literal asterisks), tools/build_guide.py (multi-paragraph table cells with bullets, \\* escape)
 - Notes: Header brand word and five "Epic" mentions are purple blanks; none left in the file. Source had two Heading 1s and two Heading 2s; mapped to Heading 2 and Heading 3 under a Heading 1 from the header title. The trailing SmartText/SmartPhrase table was kept in place at the end of "Editing Your Note".
+
+## 2026-12-01 — Converted the AMB BCMA tip sheet onto the template
+- Source: sources/2026-12-01-amb-bcma-tip-sheet-v3-old.docx (v.3 2024.1231 EYL, UW Medicine | FHCC)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_AMB_BCMA_Tip_Sheet.docx, tools/guides/bcma_tipsheet.py
+- Updated: [[Quick Start Guide Conversion Rules]] (repeat-pattern note)
+- Notes: Header brand word and one step mention of "Epic" are purple blanks; none left in the file. Two "i" boxes became Efficiency Tips and the "!" box an Important Note. No builder changes were needed.

@@ -73,3 +73,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Health_Maintenance_Follow_up_Dates.docx, tools/guides/health_maintenance_followup.py
 - Updated: [[Quick Start Guide Conversion Rules]], tools/build_guide.py (empty paragraph between consecutive body paragraphs)
 - Notes: The source had no "Epic" text; only the template header brand word is a purple blank. All seven earlier guides were rebuilt after the builder change and their text is identical to the delivered files.
+
+## 2026-12-04 — Converted the Anti-Amyloid Checklist guide onto the template
+- Source: sources/2026-12-04-amb-anti-amyloid-checklist-v1-old.docx (v1.0 11.10.2023 AMBJM, UW Medicine | Fred Hutch)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Anti_Amyloid_Checklist.docx, tools/guides/anti_amyloid_checklist.py
+- Updated: [[Quick Start Guide Conversion Rules]], tools/build_guide.py (indented paragraph inside a numbered list)
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. All eight earlier guides rebuild to text identical to their delivered files. Judgment calls to confirm: regrouped headings, Phase headings as Heading 3, one heading text repeated in the source kept as is.

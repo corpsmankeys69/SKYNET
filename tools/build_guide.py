@@ -9,6 +9,7 @@ Content kinds:
   p               plain paragraph (Normal style)
   step / bullet   numbered step (restarts per list) / level-2 bullet under a step
   bullet0         standalone bullet list item (not under a step)
+  pi              plain paragraph indented under a step (numbering continues)
   shot / shot0    highlighted [Screenshot: ...] placeholder, indented under a step / flush left
   table           data table (cells: str, or a list of str / ('bullet', str); 'bold_first_col': True): text = {'widths': [twips...], 'title': str|None, 'header': [...], 'rows': [[...]]}; black 0.5 pt borders, bold header, no shading
   tip / note      Efficiency Tip box / Important Note box (cloned from the template, icons kept)
@@ -213,6 +214,8 @@ for idx, item in enumerate(CONTENT):
         body.append(bullet0(text, current, keep, left=1800))
     elif kind == 'bullet0b':     # second level of a standalone bullet list
         body.append(bullet0(text, current, keep, left=1080))
+    elif kind == 'pi':           # paragraph inside a numbered list: indented, does not restart the numbering
+        body.append(shot(text, 720))
     elif kind == 'bullet0':
         if not in_list:
             new_list(); in_list = True

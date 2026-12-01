@@ -96,3 +96,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Change_Provider_on_a_Multi_Provider_Schedule.docx, tools/guides/change_provider_schedule.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: "Epic" appeared in the header (source body also repeated the brand line as a heading) and once in the intro sentence; all are purple blanks and none is left in the file. No builder changes.
+
+## 2026-12-08 — Converted the Keyboard Shortcuts for PC reference onto the template
+- Source: sources/2026-12-08-amb-clinician-keyboard-shortcuts-pc-v1-old.pdf (v.1 12.30.20CAS-CT, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Keyboard_Shortcuts_for_PC.docx, tools/guides/keyboard_shortcuts_pc.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Header brand word, one heading and eight sentence or table-cell mentions of "Epic" are purple blanks; none left in the file. Six main topics start on new pages per the template, so 4 pages became 7. No builder changes.

@@ -102,3 +102,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Keyboard_Shortcuts_for_PC.docx, tools/guides/keyboard_shortcuts_pc.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Header brand word, one heading and eight sentence or table-cell mentions of "Epic" are purple blanks; none left in the file. Six main topics start on new pages per the template, so 4 pages became 7. No builder changes.
+
+## 2026-12-09 — Converted the Keyboard Shortcuts for MAC reference onto the template
+- Source: sources/2026-12-09-amb-clinician-keyboard-shortcuts-mac-v1-old.pdf (v.1 12.30.20CAS-CT, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Keyboard_Shortcuts_for_MAC.docx, tools/guides/keyboard_shortcuts_mac.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Header brand word, one heading, and sentence mentions of "Epic" (including "EpicCare") are purple blanks; none left in the file. The sidebar hint became an Efficiency Tip. No builder changes.

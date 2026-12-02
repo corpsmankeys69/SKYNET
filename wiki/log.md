@@ -108,3 +108,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Keyboard_Shortcuts_for_MAC.docx, tools/guides/keyboard_shortcuts_mac.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Header brand word, one heading, and sentence mentions of "Epic" (including "EpicCare") are purple blanks; none left in the file. The sidebar hint became an Efficiency Tip. No builder changes.
+
+## 2026-12-10 — Converted the Nurse Triage Encounters (CARENET) guide onto the template
+- Source: sources/2026-12-10-amb-clinician-nurse-triage-carenet-v1-old.docx (v.1 10.01.2021 JM, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Nurse_Triage_Encounters_CARENET.docx, tools/guides/nurse_triage_carenet.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: The source header had no brand line; the template's brand word is a purple blank. Two body mentions of "Epic" are purple blanks; none left in the file. No builder changes.

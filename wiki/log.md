@@ -114,3 +114,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Nurse_Triage_Encounters_CARENET.docx, tools/guides/nurse_triage_carenet.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: The source header had no brand line; the template's brand word is a purple blank. Two body mentions of "Epic" are purple blanks; none left in the file. No builder changes.
+
+## 2026-12-11 — Converted the How to View Plan of Care Reports guide onto the template
+- Source: sources/2026-12-11-amb-clinician-how-to-view-plan-of-care-reports-v1-old.docx (v.1 04.14.21, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_How_to_View_Plan_of_Care_Reports.docx, tools/guides/plan_of_care_reports.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: The header brand word and two body mentions of "Epic" are purple blanks; none left in the file. Source step 3 (a statement) became a bullet, so the guide has 10 steps instead of 11. No builder changes.

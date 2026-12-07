@@ -132,3 +132,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Create_and_Customize_Preference_Lists.docx (and short-named copy Create_and_Customize_Preference_Lists.docx), tools/guides/preference_lists.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. All 4 procedures keep every step (source numbering restarts per section). Source steps 7, 9 and others that state a result stay as steps. No builder changes.
+
+## 2026-12-14 — Converted the Direct Scheduling with eCare (MyChart) guide onto the template
+- Source: sources/2026-12-14-amb-clinician-direct-scheduling-ecare-mychart-v1-old.docx (v.1 01.22.2021, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Direct_Scheduling_with_eCare_MyChart.docx (and short-named copy Direct_Scheduling_with_eCare_MyChart.docx), tools/guides/direct_scheduling.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. The source has no hints, so the guide has no callout boxes. No builder changes.

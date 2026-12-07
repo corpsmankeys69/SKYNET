@@ -120,3 +120,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_How_to_View_Plan_of_Care_Reports.docx, tools/guides/plan_of_care_reports.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: The header brand word and two body mentions of "Epic" are purple blanks; none left in the file. Source step 3 (a statement) became a bullet, so the guide has 10 steps instead of 11. No builder changes.
+
+## 2026-12-12 — Converted the How to Filter Chart Review Using the Exclude Option guide onto the template
+- Source: sources/2026-12-12-amb-clinician-filter-chart-review-exclude-v1-old.docx (v.1 09.20.2021, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Filter_Chart_Review_Exclude_Option.docx (and a short-named copy Filter_Chart_Review_Exclude_Option.docx), tools/guides/filter_chart_review_exclude.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. No builder changes.

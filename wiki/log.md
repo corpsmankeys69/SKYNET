@@ -150,3 +150,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Use_Express_Lanes_Rooming_Staff.docx (and short-named copy Use_Express_Lanes_Rooming_Staff.docx), tools/guides/express_lanes.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: "Epic" appeared only in the source footer, which the template footer replaces; none is left in the file. Application and audience flagged to the user. No builder changes.
+
+## 2026-12-17 — Converted the Lab Clinic Collect, UW Medicine guide onto the template
+- Source: sources/2026-12-17-amb-clinician-lab-clinic-collect-uw-medicine-v3-old.docx (v.3 06.23.2021, UW Medicine)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Lab_Clinic_Collect.docx (and short-named copy Lab_Clinic_Collect_UW_Medicine.docx), tools/guides/lab_clinic_collect.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. All 9 steps kept. No builder changes.

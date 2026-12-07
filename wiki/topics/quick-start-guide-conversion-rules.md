@@ -94,3 +94,4 @@ Rules the user set for rebuilding old PDF guides on the [[Epic Training Quick St
 ## Open items
 - Page reference and alternate-guide boxes: no rule yet (page numbers in running text now work as live "Page N" fields, see above). The BCMA FAQ says "refer to the BCMA tip sheet" in one answer; it was left as plain text.
 - eLearning reference boxes: none in the first guide.
+- Procedure tip sheet with four H2 sources (Create and Customize Preference Lists, 2026-12-13): the source Heading 1 stays the Heading 1 and each source Heading 2 is a main topic on a new page. A Heading 3 style used inside a step ("Accept.") was treated as a normal step. Hints that sat in text boxes or floating beside steps became Efficiency Tip boxes. Two inline icons in steps became yellow icon markers. `&apos;` became a plain curly apostrophe. Split lines inside steps were rejoined. (sources/2026-12-13-amb-clinician-create-customize-preference-lists-v1-old.docx)

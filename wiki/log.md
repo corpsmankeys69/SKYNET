@@ -126,3 +126,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Filter_Chart_Review_Exclude_Option.docx (and a short-named copy Filter_Chart_Review_Exclude_Option.docx), tools/guides/filter_chart_review_exclude.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. No builder changes.
+
+## 2026-12-13 — Converted the Creating and Customizing Preference Lists guide onto the template
+- Source: sources/2026-12-13-amb-clinician-create-customize-preference-lists-v1-old.docx (v.1 01.22.2021, UW Medicine | SCCA)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Create_and_Customize_Preference_Lists.docx (and short-named copy Create_and_Customize_Preference_Lists.docx), tools/guides/preference_lists.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. All 4 procedures keep every step (source numbering restarts per section). Source steps 7, 9 and others that state a result stay as steps. No builder changes.

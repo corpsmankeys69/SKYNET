@@ -144,3 +144,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Document_an_Outpatient_PFT_Charge.docx (and short-named copy Document_an_Outpatient_PFT_Charge.docx), tools/guides/pft_charge.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. All 8 steps kept. No builder changes.
+
+## 2026-12-16 — Converted the Use Express Lanes to Streamline Visit Documentation (Rooming Staff) guide onto the template
+- Source: sources/2026-12-16-use-express-lanes-streamline-visit-documentation-rooming-staff-old.docx (no header or version in source)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Use_Express_Lanes_Rooming_Staff.docx (and short-named copy Use_Express_Lanes_Rooming_Staff.docx), tools/guides/express_lanes.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: "Epic" appeared only in the source footer, which the template footer replaces; none is left in the file. Application and audience flagged to the user. No builder changes.

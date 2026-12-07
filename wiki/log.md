@@ -138,3 +138,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Direct_Scheduling_with_eCare_MyChart.docx (and short-named copy Direct_Scheduling_with_eCare_MyChart.docx), tools/guides/direct_scheduling.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left in the file. The source has no hints, so the guide has no callout boxes. No builder changes.
+
+## 2026-12-15 — Converted the Document an Outpatient Pulmonary Function Test Charge guide onto the template
+- Source: sources/2026-12-15-amb-clinician-document-outpatient-pft-charge-v1-old.docx (v.1 01.19.2021)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Document_an_Outpatient_PFT_Charge.docx (and short-named copy Document_an_Outpatient_PFT_Charge.docx), tools/guides/pft_charge.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. All 8 steps kept. No builder changes.

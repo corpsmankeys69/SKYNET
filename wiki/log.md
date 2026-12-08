@@ -184,3 +184,8 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 ## 2026-12-21 — Agreed exercise booklet conversion rules with the user
 - Updated: [[Epic Training Exercise Booklet Template]]
 - Notes: Two rounds of questions answered; rules are listed on the template page. No booklet built yet; builder for this template is still to be written.
+
+## 2026-12-22 — Converted AMB Clinician In Basket Exercise Booklet
+- Source: sources/2026-12-22-amb-clinician-in-basket-exercise-booklet-v2-old.docx
+- Updated: [[Epic Training Exercise Booklet Template]]
+- Notes: First booklet built (tools/build_booklet.py). Output: deliverables/Epic_Training_Exercise_Booklet_In_Basket.docx. No "Epic" left; validation passed. All steps kept.

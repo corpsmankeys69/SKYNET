@@ -49,3 +49,11 @@ A Word document (.docx) used to build practice-exercise booklets for Epic traini
 - Each Heading 1 (lesson, More to Explore, Answer Key) starts a new page.
 - File names: Epic_Training_Exercise_Booklet_[Title].docx plus a short-named copy.
 - All template sample text is stripped. Grammar fixes only; never merge or drop steps; flag oddities.
+
+## Precedents: Outpatient In Basket booklet (2026-12-22)
+- Builder: tools/build_booklet.py, run with tools/run_booklet.sh and a config in tools/guides/in_basket_booklet.py. Page numbers: cover is page 0, TOC is page 1. (sources/2026-12-22-amb-clinician-in-basket-exercise-booklet-v2-old.docx)
+- Old cover table dropped; the template cover keeps "UW Medicine | Fred Hutchinson Cancer Center".
+- Old exercises (H1) became exercises (H2) under the lesson "Managing In Basket Messages"; folder-name subtitle lines kept as bold lines.
+- "TRY IT OUT:" labels dropped (the template has none). Hints became callout boxes using the template's single icon box. Sub-steps became lettered sub-steps. Repeated page-header text in the body and duplicate scenario text were dropped.
+- Old booklet had no CHECK YOUR WORK, More to Explore, takeaways, review questions or answers: each is a yellow placeholder.
+- Open: template "More to Explore" numbering continues from the earlier list; the builder restarts at 1.

@@ -162,3 +162,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Create_and_Route_a_Plan_of_Care.docx (and short-named copy Create_and_Route_a_Plan_of_Care.docx), tools/guides/create_route_plan_of_care.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Header brand word and two body mentions of "Epic" are purple blanks; none left in the file. All 20 steps kept (8 create, 5 route, 7 cosign). No builder changes.
+
+## 2026-12-19 — Converted the Documenting Collection Task for Path/Pap/HPV Specimens In-Clinic guide onto the template
+- Source: sources/2026-12-19-amb-clinician-collection-task-path-pap-hpv-in-clinic-v3-old.docx (v.11.19.2021)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Documenting_Collection_Task_Path_Pap_HPV_Specimens.docx (and short-named copy Collection_Task_Path_Pap_HPV_InClinic.docx), tools/guides/path_pap_hpv_collection.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. 7 steps in the first topic, 13 in the second; no steps merged or dropped. No builder changes.

@@ -194,3 +194,8 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Source: sources/2026-12-23-amb-clinician-documenting-pending-medication-refill-requests-v2-old.docx
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Header brand word was the only "Epic"; none left. All 34 steps kept. No builder changes.
+
+## 2026-12-24 — Converted AMB Clinician Pre-Procedure, Final Verification and Specimen Collection guide
+- Source: sources/2026-12-24-amb-clinician-document-preprocedure-final-verification-specimen-collection-v3-old.docx
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Header brand word was the only "Epic"; none left. All 18 steps kept. No builder changes.

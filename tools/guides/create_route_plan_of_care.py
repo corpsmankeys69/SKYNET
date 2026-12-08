@@ -1,0 +1,58 @@
+"""Guide config: How to Create and Route a Plan of Care (source: AMB Clinician How to Create and Route a Plan of Care.docx, v.3 04.19.21)."""
+TITLE = 'How to Create and Route a Plan of Care'
+HEADER_TITLE = 'How to Create and Route a Plan of Care'
+APP_AUD = 'Ambulatory | Outpatient Therapist'
+LINKS = {}
+CONTENT = [
+ ('h1', 'How to Create and Route a Plan of Care'),
+ ('p', '**Plan of Care** is the tool used when creating and tracking a patient’s progress. During the patient’s first visit, you will need to complete a **Plan of Care**. **You must create and complete the therapy note for your patient prior to starting the Plan of Care**.'),
+
+ ('h2', 'Create a Plan of Care'),
+ ('p', 'Document your note using the appropriate therapy note template. Creating an **Evaluation Note** is required to create a Plan of Care.'),
+ ('step', 'After you have created the evaluation note, click the **Plan of Care** activity.'),
+ ('shot', '[[Screenshot: Plan of Care activity]]'),
+ ('shot', '[[Screenshot: Plan of Care activity, second image]]'),
+ ('step', 'Next, click the **Start a New Plan** button to begin the Plan of Care.'),
+ ('step', 'Click the **Create** button to start the new plan.'),
+ ('shot', '[[Screenshot: Start a New Plan and Create buttons]]'),
+ ('step', 'Click **Accept** to close your **Note** in **My Note** window.'),
+ ('shot', '[[Screenshot: My Note window with the Accept button]]'),
+ ('step', 'Notice the evaluation note created in the **Notes** activity is now the **Plan of Care** note.'),
+ ('step', 'The plan of care remains active across multiple outpatient visits until the **Effective To Date** is reached.'),
+ ('tip', 'Set the effective to date based on what your plan is for the patient.'),
+ ('shot', '[[Screenshot: Plan of Care note with the Effective To Date field]]'),
+ ('step', 'Click the **Add** button to add physician or other providers that need to sign the plan of care.'),
+ ('bullet', 'The provider who sent the referral appears automatically.'),
+ ('bullet3', 'If not done already, mark them as a reviewer and indicate that they must sign the plan and click **Accept**.'),
+ ('shot', '[[Screenshot: Provider list with the reviewer and must sign options and the Accept button]]'),
+ ('step', 'Once you have created the **Plan of Care**, click **Finalize**, the system will automatically send a request to the provider to sign it.'),
+ ('tip', 'If the provider has ((blank)), it will go to their InBasket where they can electronically sign it.'),
+ ('tip', 'If the provider does not use ((blank)), it will be faxed to the number we have on file.'),
+ ('shot', '[[Screenshot: Finalize button]]'),
+
+ ('h2', 'Route a Plan of Care'),
+ ('step', 'If the provider is an external provider, route it to the external provider by clicking the share button.'),
+ ('shot', '[[Screenshot: Share button]]'),
+ ('step', 'Next click the **Continue** button.'),
+ ('shot', '[[Screenshot: Continue button]]'),
+ ('step', 'After clicking continue, you are taken to **Communications**. Click the **Free Text** button.'),
+ ('step', 'Add the external provider’s information and click **Accept**.'),
+ ('shot', '[[Screenshot: External provider information window]]'),
+ ('step', 'The **Plan of Care** is now a note in the **Communications** note field. Edit the note as needed then click **Send Now** to fax the note to an external provider.'),
+ ('shot', '[[Screenshot: Communications note field with the Send Now button]]'),
+
+ ('h2', 'Cosigning a Plan of Care-Internal Provider'),
+ ('p', 'Once the **Plan of Care** is finalized, it is sent to the Internal Provider’s **InBasket** for cosigning.'),
+ ('step', 'Click the In Basket button on the Global toolbar.'),
+ ('shot', '[[Screenshot: In Basket button on the Global Toolbar]]'),
+ ('step', 'Click the **Chart Completion** InBasket folder on the left side to open the folder where the cosign **Plan of Care** message is located.'),
+ ('step', 'Click the patient message row to open the message.'),
+ ('shot', '[[Screenshot: Chart Completion folder and the patient message row]]'),
+ ('step', 'Review the **Plan of Care** on the right or the bottom of the message.'),
+ ('step', 'To sign the **Plan of Care**, click the **Sign** button on the toolbar.'),
+ ('shot', '[[Screenshot: Sign button on the toolbar]]'),
+ ('step', 'After you click the **Sign** button, the message automatically is removed from the **Chart Completion** folder.'),
+ ('step', 'Click the refresh arrows. If the **Chart Completion** folder disappears, there are no other messages in the folder.'),
+ ('shot', '[[Screenshot: Refresh arrows]]'),
+ ('shot', '[[Screenshot: In Basket with the Chart Completion folder gone]]'),
+]

@@ -156,3 +156,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Lab_Clinic_Collect.docx (and short-named copy Lab_Clinic_Collect_UW_Medicine.docx), tools/guides/lab_clinic_collect.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. All 9 steps kept. No builder changes.
+
+## 2026-12-18 — Converted the How to Create and Route a Plan of Care guide onto the template
+- Source: sources/2026-12-18-amb-clinician-create-and-route-plan-of-care-v3-old.docx (v.3 04.19.21)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Create_and_Route_a_Plan_of_Care.docx (and short-named copy Create_and_Route_a_Plan_of_Care.docx), tools/guides/create_route_plan_of_care.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Header brand word and two body mentions of "Epic" are purple blanks; none left in the file. All 20 steps kept (8 create, 5 route, 7 cosign). No builder changes.

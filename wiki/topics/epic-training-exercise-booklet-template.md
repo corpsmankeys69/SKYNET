@@ -1,0 +1,39 @@
+---
+title: Epic Training Exercise Booklet Template
+aliases: [Exercise Booklet template, Epic exercise booklet]
+tags: [template, word, brand, documentation, exercises]
+created: 2026-12-21
+updated: 2026-12-21
+sources: [sources/2026-12-21-epic-training-exercise-booklet-template.docx]
+---
+
+# Epic Training Exercise Booklet Template
+
+A Word document (.docx) used to build practice-exercise booklets for Epic training. It belongs to UW Medicine | Fred Hutch and shares the brand look of [[Epic Training Quick Start Guide Template]]. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+
+## Page and fonts
+- US Letter, 1 inch margins, header 0.3 inch, footer 0.38 inch. The first page has its own layout (no header or footer) and page numbers start at 0, so the contents page is page 1. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+- Calibri 11 pt body. Heading 1 is Calibri 16 pt bold, Heading 2 is 14 pt, Heading 3 is 12 pt, all in brand purple 38296B. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+- The cover uses purple 260053: "UW Medicine | Fred Hutchinson Cancer Center" at 12 pt, then "Epic [Application]" in Calibri Light 44 pt, then "[Course Title] Exercise Booklet", with a thick purple rule on the left of the block. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+
+## Header and footer (pages after the cover)
+- Header: "Epic Training" in bold purple, then "[Course Title] Exercise Booklet", then "Application | Audience" in small type. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+- Footer: page number centered, version line "v1.0 02.09.2026 INITIALS" at left, "UW Medicine | Fred Hutch" at right, and a purple gradient bar. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+
+## Page order
+1. Cover.
+2. Table of Contents (levels 1 to 3).
+3. Optional "Log into Epic" exercise, only for Department Training. It has a note box with a tip-sheet reference, checkbox steps (a hollow bullet), and an 11-row table (User ID, Title, Assigned User Name, Practice Patient's Last Name) with a light blue header row D9E1F2.
+4. One Heading 1 per lesson, with Heading 2 exercises. Each exercise has optional instructions, a scenario box, numbered steps with bullet details, and "CHECK YOUR WORK:".
+5. "More to Explore" (Heading 1) with extra exercises, then Heading 3 items: Review this Topic, Key Takeaways, Review Questions.
+6. "Answer Key" (Heading 1) with "Answers - <Exercise Title>" and "Answers - Review Questions" (Heading 2), and the lesson titles as Heading 3.
+(sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+
+## Exercise parts
+- Scenario box: a one-cell table with a black border, a person icon, a bold name, a scenario sentence, and bullet details. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+- Steps: numbered, with bullet details under them. A detail can be a question for the trainee to answer. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+- CHECK YOUR WORK: underlined label, one line saying what to do, then bullets: what trainees see if they succeed, and what to do if they do not. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+- Review Questions: a bullet with the question, then a line to write on. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+
+## Open questions
+- The template numbering in "More to Explore" continues from the previous list (steps start at 4). Unclear if intended. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)

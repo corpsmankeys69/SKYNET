@@ -13,3 +13,4 @@ repository, and `wiki/log.md` for the full change history.
 ### Documents and templates
 - [[Quick Start Guide Conversion Rules]] — how old PDF guides are rebuilt on the template
 - [[Epic Training Quick Start Guide Template]] — fonts, colors, header, footer, and callout box spec for Quick Start Guides
+- [[Epic Training Exercise Booklet Template]] — cover, header, footer, lesson/exercise layout, and answer key spec for exercise booklets

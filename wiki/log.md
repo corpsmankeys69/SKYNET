@@ -174,3 +174,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Document_Historical_Immunizations_Not_in_WAIIS.docx (and short-named copy Document_Historical_Immunizations_WAIIS.docx), tools/guides/historical_immunizations.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. All 14 steps kept. No builder changes.
+
+## 2026-12-21 — Studied the Epic Training Exercise Booklet template
+- Source: sources/2026-12-21-epic-training-exercise-booklet-template.docx (pasted by user)
+- Created: [[Epic Training Exercise Booklet Template]]
+- Updated: wiki/index.md
+- Notes: Spec only; no booklet built yet. Questions to the user are open before the first conversion.

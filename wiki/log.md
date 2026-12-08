@@ -168,3 +168,9 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: deliverables/Epic_Training_Quick_Start_Guide_Documenting_Collection_Task_Path_Pap_HPV_Specimens.docx (and short-named copy Collection_Task_Path_Pap_HPV_InClinic.docx), tools/guides/path_pap_hpv_collection.py
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. 7 steps in the first topic, 13 in the second; no steps merged or dropped. No builder changes.
+
+## 2026-12-20 — Converted the Document Historical Immunizations Not Available From WAIIS guide onto the template
+- Source: sources/2026-12-20-amb-clinician-document-historical-immunizations-waiis-v2-old.docx (v.2 02.16.2022)
+- Created: deliverables/Epic_Training_Quick_Start_Guide_Document_Historical_Immunizations_Not_in_WAIIS.docx (and short-named copy Document_Historical_Immunizations_WAIIS.docx), tools/guides/historical_immunizations.py
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Only the header brand word had "Epic"; it is a purple blank and none is left. All 14 steps kept. No builder changes.

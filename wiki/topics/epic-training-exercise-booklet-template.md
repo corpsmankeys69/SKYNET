@@ -37,3 +37,15 @@ A Word document (.docx) used to build practice-exercise booklets for Epic traini
 
 ## Open questions
 - The template numbering in "More to Explore" continues from the previous list (steps start at 4). Unclear if intended. (sources/2026-12-21-epic-training-exercise-booklet-template.docx)
+
+## Agreed conversion rules (2026-12-21)
+- Sources can be old exercise booklets (converted) or tip sheets and notes (exercises written from them). (user answer, 2026-12-21)
+- Output is .docx. The user adds screenshots and edits the footer; the template footer stays. Images become yellow placeholder lines.
+- "Log into Epic" page: included only when the source booklet has it.
+- Every "Epic" (cover, header, login page, body text, document properties) becomes a purple-shaded blank. URLs containing "epic" are left alone and the user is told.
+- Numbered steps restart at 1 in every exercise.
+- Missing answer key, review questions, or key takeaways: keep the heading with an empty yellow placeholder. Never invent answers.
+- Scenario box keeps the template's person icon. CHECK YOUR WORK keeps the underlined label, with success and fix bullets from the source wording.
+- Each Heading 1 (lesson, More to Explore, Answer Key) starts a new page.
+- File names: Epic_Training_Exercise_Booklet_[Title].docx plus a short-named copy.
+- All template sample text is stripped. Grammar fixes only; never merge or drop steps; flag oddities.

@@ -180,3 +180,7 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Created: [[Epic Training Exercise Booklet Template]]
 - Updated: wiki/index.md
 - Notes: Spec only; no booklet built yet. Questions to the user are open before the first conversion.
+
+## 2026-12-21 — Agreed exercise booklet conversion rules with the user
+- Updated: [[Epic Training Exercise Booklet Template]]
+- Notes: Two rounds of questions answered; rules are listed on the template page. No booklet built yet; builder for this template is still to be written.

@@ -189,3 +189,8 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Source: sources/2026-12-22-amb-clinician-in-basket-exercise-booklet-v2-old.docx
 - Updated: [[Epic Training Exercise Booklet Template]]
 - Notes: First booklet built (tools/build_booklet.py). Output: deliverables/Epic_Training_Exercise_Booklet_In_Basket.docx. No "Epic" left; validation passed. All steps kept.
+
+## 2026-12-23 — Converted AMB Clinician Documenting and Pending Medication Refill Requests
+- Source: sources/2026-12-23-amb-clinician-documenting-pending-medication-refill-requests-v2-old.docx
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Header brand word was the only "Epic"; none left. All 34 steps kept. No builder changes.

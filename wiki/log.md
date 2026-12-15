@@ -199,3 +199,8 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Source: sources/2026-12-24-amb-clinician-document-preprocedure-final-verification-specimen-collection-v3-old.docx
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Header brand word was the only "Epic"; none left. All 18 steps kept. No builder changes.
+
+## 2026-12-25 — Converted AMB Clinician In-Clinic Non-Sedation Quick Start Guide
+- Source: sources/2026-12-25-amb-clinician-in-clinic-non-sedation-quick-start-guide-v3-old.docx
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: Largest guide so far (11 pages, 28 headings). "Epic" in header brand, a hint and a step became purple blanks; none left. All steps kept. No builder changes.

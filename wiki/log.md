@@ -204,3 +204,8 @@ major edit. See `CLAUDE.md` §6 for the format contract.
 - Source: sources/2026-12-25-amb-clinician-in-clinic-non-sedation-quick-start-guide-v3-old.docx
 - Updated: [[Quick Start Guide Conversion Rules]]
 - Notes: Largest guide so far (11 pages, 28 headings). "Epic" in header brand, a hint and a step became purple blanks; none left. All steps kept. No builder changes.
+
+## 2026-12-26 — Converted AMB Clinician Allergy Immunotherapy Charges
+- Source: sources/2026-12-26-amb-clinician-allergy-immunotherapy-charges-v1-old.pdf
+- Updated: [[Quick Start Guide Conversion Rules]]
+- Notes: 2-page guide, 6 steps/bullets kept. No "Epic" in source. No builder changes.
